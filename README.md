@@ -1,3 +1,3 @@
-# Neon Tunnel: Gravity Flip - legal pages
+# Zairuq Tunnel - legal pages
 
 Privacy Policy and Terms of Use for the mobile game.
